@@ -1,0 +1,7 @@
+# Write a recursive function to find the factorial of a number.
+def fact(n):
+    if n==0:
+        return 1
+    return fact(n-1)*n
+n=5
+print(fact(n))
